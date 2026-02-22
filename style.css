@@ -1,0 +1,22 @@
+* {
+    transition: all 300ms ease;
+}
+
+.redtext {
+    color: red;
+}
+
+.dark-theme {
+    background-color: black;
+    color: white;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+}
+
+.wrap{
+    display: flex;
+    justify-content: center;
+}
